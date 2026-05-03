@@ -1,0 +1,55 @@
+.about-page {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-page h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.about-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.about-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.about-section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.about-section h2 {
+  color: #3498db;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.about-section p {
+  line-height: 1.8;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.about-section ul,
+.about-section ol {
+  line-height: 2;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.about-section ul li,
+.about-section ol li {
+  margin-bottom: 0.5rem;
+}

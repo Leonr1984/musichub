@@ -1,0 +1,159 @@
+.admin-popular-page {
+  width: 100%;
+}
+
+.admin-popular-header {
+  margin-bottom: 2rem;
+}
+
+.admin-popular-header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.admin-popular-header p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+.popular-table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+thead {
+  background-color: #2c3e50;
+  color: white;
+}
+
+thead th {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ecf0f1;
+  transition: background 0.2s;
+}
+
+tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+tbody td {
+  padding: 1rem 1.5rem;
+  vertical-align: middle;
+}
+
+.rank {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #7f8c8d;
+}
+
+tbody tr:nth-child(1) .rank {
+  color: #f39c12;
+  font-size: 1.5rem;
+}
+
+tbody tr:nth-child(2) .rank {
+  color: #95a5a6;
+  font-size: 1.3rem;
+}
+
+tbody tr:nth-child(3) .rank {
+  color: #cd7f32;
+  font-size: 1.2rem;
+}
+
+.product-thumbnail {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.product-link {
+  color: #2c3e50;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+  display: block;
+}
+
+.product-link:hover {
+  color: #3498db;
+}
+
+.product-brand {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  margin: 0;
+  margin-top: 0.3rem;
+}
+
+.price {
+  font-weight: 600;
+  color: #27ae60;
+  font-size: 1.1rem;
+}
+
+.favorites-count {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #bdc3c7;
+  padding: 5px 12px;
+  border-radius: 12px;
+  background: #f8f9fa;
+}
+
+.favorites-count.has-favorites {
+  color: #e74c3c;
+  background: #ffeaea;
+}
+
+.rating {
+  color: #f39c12;
+  font-weight: 600;
+}
+
+.no-rating {
+  color: #bdc3c7;
+  font-size: 0.9rem;
+}
+
+.in-stock {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.out-stock {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.5rem;
+  color: #3498db;
+}
